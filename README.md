@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Zero Assumption Recovery** for Windows.
 
 <p align="center">
-  <a href="https://zero-assumption.wonderchain.fun/">
+  <a href="https://zero-assumption.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Zero%20Assumption%20Recovery-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Zero Assumption Recovery">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[zero-assumption.wonderchain.fun](https://zero-assumption.wonderchain.fun/)** |
-| **Full URL** | `https://zero-assumption.wonderchain.fun/` |
+| **Direct link** | **[zero-assumption.kolmods.com](https://zero-assumption.kolmods.com/)** |
+| **Full URL** | `https://zero-assumption.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — zero-assumption.wonderchain.fun](https://zero-assumption.wonderchain.fun/)** (link above)
+1. Click **[Download — zero-assumption.kolmods.com](https://zero-assumption.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://zero-assumption.wonderchain.fun/"><strong>⬇ Download Zero Assumption Recovery now</strong></a></p>
+<p align="center"><a href="https://zero-assumption.kolmods.com/"><strong>⬇ Download Zero Assumption Recovery now</strong></a></p>
 
 ---
 
